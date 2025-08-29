@@ -1,0 +1,12 @@
+transformers>=4.43,<4.56
+accelerate>=0.30
+datasets>=2.19
+peft>=0.12
+bitsandbytes>=0.43
+trl>=0.9
+einops
+torch>=2.2,<2.8
+torchvision
+numpy
+tqdm
+# mamba-ssm  # Temporarily disabled due to CUDA compatibility issues
